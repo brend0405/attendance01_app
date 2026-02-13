@@ -8,7 +8,7 @@ st.set_page_config(page_title="통합 근태 관리 시스템", layout="wide")
 st.title("🚀 근태 관리 및 행정 페이지")
 
 # 구글 시트 연결 (팀장님 시트 주소를 여기에 입력하세요)
-url = "https://docs.google.com/spreadsheets/d/여러분의_시트_아이디/edit#gid=0"
+url = "https://docs.google.com/spreadsheets/d/Myapp/edit#gid=0"
 conn = st.connection("gsheets", type=GSheetsConnection)
 
 # 데이터 불러오기
@@ -83,3 +83,4 @@ elif menu == "관리자 설정":
     if st.button("설정 저장"):
         conn.update(spreadsheet=url, worksheet="Settings", data=edited_branches)
         st.success("사업장 리스트가 업데이트되었습니다!")
+
